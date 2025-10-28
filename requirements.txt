@@ -1,0 +1,6 @@
+autogen-core>=0.4.0.dev20250401
+autogen-agentchat>=0.4.0.dev20250401
+pydantic>=2.5
+atheris>=2.3.0          # 模糊测试
+bandit>=1.7.9           # 静态安全扫描
+pytest>=8.0             # 单元测试
